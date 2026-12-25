@@ -1,5 +1,7 @@
 # Loop-erased ants need not find shortest paths
 
+Zenodo: [doi:10.5281/zenodo.24368659](https://doi.org/10.5281/zenodo.24368659) (all versions).
+
 Yitzchak Shmalo
 
 In the ant process an ant walks from a nest to a food source on a weighted graph, and the
