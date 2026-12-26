@@ -12,7 +12,7 @@ law, and on a graph with six vertices an edge on no shortest path keeps a positi
 weight with positive probability. Adding a path at the nest gives counterexamples at every
 distance at least three.
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check.py`: exact rational checks of the computations in the paper (the sum of the
   path numerators, the drift, the polynomial bound used in the trapping argument) and a comparison of the law of
   the reinforced path computed from spanning trees, from the forward erasure and from the
